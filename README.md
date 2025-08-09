@@ -1,26 +1,40 @@
-# Raylib C++ Starter Template
+# Pong Game
 
-Raylib C++ Starter Template for Visual Studio Code on Windows.
+A classic Pong game created in C++ using the [raylib](https://www.raylib.com/) library, following Object-Oriented Programming (OOP) principles.  
+Features both single-player and two-player modes, plus a scoring system.
 
-This demo project contains a bouncing ball raylib example program.
+---
 
-It works with raylib version 4.5.
-Tested on both Windows 10 and Windows 11.
+## Screenshots
 
-# Video Tutorial
+**Start Menu**  
+![Start Menu](Photos/menu.png)
 
-<p align="center">
-  <img src="preview.jpg" alt="" width="800">
-</p>
+**Gameplay**  
+![Gameplay](Photos/game.png)
 
-<p align="center">
-🎥 <a href="https://www.youtube.com/watch?v=PaAcVk5jUd8">Video Tutorial on YouTube</a>
-</p>
+---
 
-<br>
-<br>
-<p align="center">
-| 📺 <a href="https://www.youtube.com/channel/UC3ivOTE5EgpmF2DHLBmWIWg">My YouTube Channel</a>
-| 🌍 <a href="https://www.programmingwithnick.com">My Website</a> | <br>
-</p>
+## Features
+- 1 Player Mode – Play against a simple AI opponent
+- 2 Player Mode – Challenge a friend locally
+- Scoring System – Points are tracked and displayed during gameplay
+- OOP Design – Game elements (paddles, ball) implemented as separate classes
 
+---
+
+## Technologies Used
+- Language: C++
+- Graphics & Input: [raylib](https://www.raylib.com/)
+- Paradigm: Object-Oriented Programming
+
+---
+
+## Controls
+### 1 Player Mode
+- ↑ / ↓ → Move Paddle Up/Down
+- AI controls the left paddle automatically
+
+### 2 Player Mode
+- Player 1: ↑ / ↓ → Move Paddle Up/Down
+- Player 2: W / S → Move Paddle Up/Down
